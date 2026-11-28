@@ -2,7 +2,13 @@
 
 A personal Streamlit dashboard built on my own Garmin data. Each screen answers a plain-language question: *How recovered am I? When should I be asleep tonight? What workout should I do today? Am I getting fitter?* Garmin Connect, by contrast, spreads raw metrics across dozens of screens.
 
-<!-- TODO: add a screenshot or GIF here, e.g. ![Today tab](docs/today.png) -->
+![Today tab: last night's sleep, recovery, tonight's bedtime and today's workout](docs/screenshots/today.png)
+
+| Sleep | Training | Food |
+|:---:|:---:|:---:|
+| ![Sleep tab](docs/screenshots/sleep.png) | ![Training tab](docs/screenshots/training.png) | ![Food tab](docs/screenshots/food.png) |
+
+<sub>Screenshots use generated sample data, not my real health data.</sub>
 
 ## Features
 
@@ -61,8 +67,11 @@ Health data stays on my computer. `sleep.db` and personal CSVs are git-ignored, 
 
 ## What I learned
 
-<!-- TODO: 3–5 bullets in your own words, e.g.:
-- Working with a rate-limited API (32-day range limits, 24-hour tokens)
-- Designing a SQLite schema that handles missing days
-- Turning raw metrics into a recommendation someone can act on
--->
+This started as my Python learning project, and building something I actually use every day taught me more than exercises did.
+
+- **Working with a real API's limits.** Garmin's personal API issues tokens that expire after 24 hours, rejects sleep requests longer than about 32 days, and pages its activity list. I learned to read the docs carefully, split long date ranges into chunks, and fail with a clear message instead of a stack trace.
+- **Real data is messy.** I don't always wear my watch, and the most recent day is only partly synced. Every chart and calculation had to cope with gaps instead of assuming a clean row for every day.
+- **Letting the database grow with the app.** Each time I started saving a new field from Garmin, my old database broke. So I wrote one `upsert` helper that adds any missing columns automatically, and old data keeps working as the app grows.
+- **Separating logic from the interface.** All the calculations (sleep need, recovery, training balance, bedtime) live in `insights.py` as plain functions that take a DataFrame and return numbers. I can try them in a Python shell without starting the app, which made bugs far easier to find.
+- **Honesty is a design decision.** It's tempting to present my own estimates as if they were Garmin's metrics. I made the app label what it computes, compare against my own baselines rather than generic norms, and say when a finding rests on only a few nights.
+- **Keeping personal data personal.** API keys come only from environment variables, the database is git-ignored, and the app is reachable only from my laptop or my phone over Tailscale, never the public internet.
