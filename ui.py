@@ -340,14 +340,14 @@ button[data-variant="segmented_control"]:hover { color: var(--text) !important; 
 [class*="st-key-card"] [data-testid="stExpander"] summary p { font-weight: 600; }
 
 /* Pill-style choices: period pickers and the calorie goal */
-:is(.st-key-period, .st-key-wperiod, .st-key-goal, .st-key-wunit, [class*="st-key-f_slot"]) [role="radiogroup"] { background: transparent; padding: 0; gap: 6px; }
-:is(.st-key-period, .st-key-wperiod, .st-key-goal, .st-key-wunit, [class*="st-key-f_slot"]) button[data-variant="segmented_control"] { flex: 0 0 auto; min-height: 36px;
+:is(.st-key-period, .st-key-wperiod, .st-key-goal, .st-key-food_metric, .st-key-wunit, [class*="st-key-f_slot"]) [role="radiogroup"] { background: transparent; padding: 0; gap: 6px; }
+:is(.st-key-period, .st-key-wperiod, .st-key-goal, .st-key-food_metric, .st-key-wunit, [class*="st-key-f_slot"]) button[data-variant="segmented_control"] { flex: 0 0 auto; min-height: 36px;
   padding: 4px 14px !important; border-radius: 99px !important; background: var(--card) !important; }
-[class*="st-key-card"] :is(.st-key-wperiod, .st-key-goal, .st-key-wunit, [class*="st-key-f_slot"]) button[data-variant="segmented_control"] { background: var(--card-2) !important; }
-:is(.st-key-period, .st-key-wperiod, .st-key-goal, .st-key-wunit, [class*="st-key-f_slot"]) button[data-variant="segmented_control"] p { letter-spacing: 0; font-weight: 600; }
-.stApp :is(.st-key-period, .st-key-wperiod, .st-key-goal, .st-key-wunit, [class*="st-key-f_slot"]) button[data-variant="segmented_control"][aria-checked="true"] {
+[class*="st-key-card"] :is(.st-key-wperiod, .st-key-goal, .st-key-food_metric, .st-key-wunit, [class*="st-key-f_slot"]) button[data-variant="segmented_control"] { background: var(--card-2) !important; }
+:is(.st-key-period, .st-key-wperiod, .st-key-goal, .st-key-food_metric, .st-key-wunit, [class*="st-key-f_slot"]) button[data-variant="segmented_control"] p { letter-spacing: 0; font-weight: 600; }
+.stApp :is(.st-key-period, .st-key-wperiod, .st-key-goal, .st-key-food_metric, .st-key-wunit, [class*="st-key-f_slot"]) button[data-variant="segmented_control"][aria-checked="true"] {
   background: var(--accent-soft) !important; color: var(--accent) !important; }
-:is(.st-key-wperiod, .st-key-goal, .st-key-wunit, [class*="st-key-f_slot"]) { padding: 0 6px; }
+:is(.st-key-wperiod, .st-key-goal, .st-key-food_metric, .st-key-wunit, [class*="st-key-f_slot"]) { padding: 0 6px; }
 
 /* Buttons */
 [data-testid="stBaseButton-secondary"] { border-radius: 99px; border: 1px solid var(--line); background: var(--card);
