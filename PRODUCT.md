@@ -28,7 +28,7 @@ Garmin Connect spreads this data across many screens of raw metrics. This app an
 
 ## Operating Context
 
-- **Where it runs:** locally. `app.py` is a Streamlit app on the owner's Windows PC, launched from a desktop shortcut (`Sleep Dashboard.bat`) and viewed in a browser on the PC or on the phone over the local network.
+- **Where it runs:** locally. `app.py` is a Streamlit app on the owner's Windows PC, launched from a desktop shortcut (`Baseline.bat`) and viewed in a browser on the PC or on the phone over the local network.
 - **How data arrives:** `sync.py` pulls from the Garmin Connect Personal API into SQLite (`sleep.db`). The watch syncs to Garmin through the phone app, so the dashboard can only show what Garmin's servers have.
 - **When it's used:** typical moments are the morning check-in, evening bedtime planning, and after workouts.
 

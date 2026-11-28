@@ -1,6 +1,6 @@
-# Garmin Sleep & Training Dashboard
+# Baseline
 
-A personal Streamlit dashboard built on my own Garmin data. Each screen answers a plain-language question: *How recovered am I? When should I be asleep tonight? What workout should I do today? Am I getting fitter?* Garmin Connect, by contrast, spreads raw metrics across dozens of screens.
+Baseline is a personal Streamlit dashboard built on my own Garmin data. Each screen answers a plain-language question: *How recovered am I? When should I be asleep tonight? What workout should I do today? Am I getting fitter?* Garmin Connect, by contrast, spreads raw metrics across dozens of screens.
 
 ![Today tab: last night's sleep, recovery, tonight's bedtime and today's workout](docs/screenshots/today.png)
 
@@ -59,7 +59,7 @@ python sync.py 365              # first run: fill in a year of history
 streamlit run app.py
 ```
 
-On Windows, double-click `Sleep Dashboard.bat` after setup.
+On Windows, double-click `Baseline.bat` after setup.
 
 ## Privacy
 

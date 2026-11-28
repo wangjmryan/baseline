@@ -1,4 +1,4 @@
-"""Fitness + sleep dashboard.  Run:  streamlit run app.py
+"""Baseline: sleep and training dashboard.  Run:  streamlit run app.py
 
 What's where:
   app.py      - what goes on each tab (this file)
@@ -28,7 +28,7 @@ from db import (delete_meal, delete_weight, get_meta, load, load_classes, load_m
 from ui import (card, card_head, chip, clock, clock_range, day, dur, dur_min, hhmm, html, icon,
                 join_words, meter_row, notice, num, row, strip)
 
-st.set_page_config(page_title="Fitness", page_icon=":material/monitor_heart:", layout="wide")
+st.set_page_config(page_title="Baseline", page_icon=":material/monitor_heart:", layout="wide")
 ui.inject_css()
 
 
